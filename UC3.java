@@ -20,7 +20,6 @@ public class UC3 {
     static class Quantity {
         private double value;
         private LengthUnit unit;
-
         public Quantity(double value, LengthUnit unit) {
             if (Double.isNaN(value)) {
                 throw new IllegalArgumentException("Invalid numeric value");
